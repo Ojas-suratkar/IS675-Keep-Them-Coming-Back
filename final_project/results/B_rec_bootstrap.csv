@@ -1,0 +1,8 @@
+Comparison,MAP@12 difference,95% CI low,95% CI high
+Gradient Boosted Trees minus pop,0.02762,0.02625,0.02903
+Gradient Boosted Trees minus Logistic Regression,0.00465,0.00401,0.00534
+Gradient Boosted Trees minus Decision Tree,0.00467,0.00404,0.00534
+Gradient Boosted Trees minus Random Forest,0.00037,-8e-05,0.00081
+Gradient Boosted Trees minus Neural Network (PyTorch MLP),0.00308,0.00252,0.00365
+Gradient Boosted Trees minus Gradient Boosted Trees without CNN style features (ablation),0.00051,0.00013,0.00091
+"Gradient Boosted Trees minus Gradient Boosted Trees without any photo input (ablation: no CNN features, no look-alike candidates)",0.00128,0.00083,0.00175

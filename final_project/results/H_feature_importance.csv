@@ -1,0 +1,64 @@
+Feature,Input family,Importance (%)
+days_since_bought,Purchase history,29.687
+seg_pop7,Customer table (tabular),18.508
+pop7,Purchase history,7.894
+c_type,Catalog labels,3.815
+pop_trend,Purchase history,2.363
+c_garment,Catalog labels,2.067
+share_index,Catalog labels,1.898
+cos,Product photos (deep learning),1.831
+online_share,Purchase history,1.731
+n_bought,Purchase history,1.56
+spend,Purchase history,1.506
+c_colour,Catalog labels,1.505
+price_ratio,Purchase history,1.496
+recency,Purchase history,1.418
+age,Customer table (tabular),1.308
+item_price,Purchase history,1.138
+item_age,Purchase history,1.051
+churn_risk,Customer table (tabular),0.952
+pt_fabric_texture,Product photos (deep learning),0.94
+pt_season_item,Product photos (deep learning),0.895
+pt_length,Product photos (deep learning),0.842
+avg_price,Purchase history,0.837
+pop28,Purchase history,0.807
+pt_neckline_collar,Product photos (deep learning),0.801
+pt_price_item,Product photos (deep learning),0.773
+pt_season_gap,Product photos (deep learning),0.759
+pt_price_gap,Product photos (deep learning),0.751
+pt_match,Product photos (deep learning),0.739
+share_ptype,Product photos (deep learning),0.727
+pt_fit_shape,Product photos (deep learning),0.69
+share_colour,Catalog labels,0.675
+pt_warmth,Product photos (deep learning),0.672
+pt_closures,Product photos (deep learning),0.663
+pt_sleeves_straps,Product photos (deep learning),0.65
+share_type,Catalog labels,0.625
+pt_details,Product photos (deep learning),0.585
+frequency,Purchase history,0.531
+share_pattern,Catalog labels,0.459
+share_ladieswear,Catalog labels,0.363
+share_divided,Catalog labels,0.34
+fav_group,Catalog labels,0.328
+share_group,Catalog labels,0.317
+c_pattern,Catalog labels,0.299
+rule_lift,Catalog labels,0.297
+n_types,Catalog labels,0.285
+n_visits,Purchase history,0.258
+src_emb,Product photos (deep learning),0.24
+share_menswear,Catalog labels,0.19
+c_index,Catalog labels,0.142
+share_sport,Catalog labels,0.141
+share_baby_children,Catalog labels,0.129
+src_seg,Customer table (tabular),0.112
+src_newp,Product photos (deep learning),0.107
+c_group,Catalog labels,0.106
+fnf,Customer table (tabular),0.059
+src_rep,Purchase history,0.055
+active,Customer table (tabular),0.042
+src_rule,Catalog labels,0.024
+fn,Customer table (tabular),0.006
+src_newc,Catalog labels,0.006
+club,Customer table (tabular),0.002
+is_new,Purchase history,0.0
+src_pop,Purchase history,0.0

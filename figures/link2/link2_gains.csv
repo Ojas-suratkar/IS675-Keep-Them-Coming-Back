@@ -1,0 +1,33 @@
+Group,Products,From,To,Metric,From value,To value,Gain,95% CI low,95% CI high
+All returning customers,All products,Catalog labels only,ResNet-50 photos only,Hit@12,0.0174,0.0118,-0.0056,-0.00775,-0.00365
+All returning customers,All products,Catalog labels only,ResNet-50 photos only,AUC,0.66465,0.58458,-0.08007,-0.08347,-0.07691
+All returning customers,All products,Catalog labels only,Team CNN photos only,Hit@12,0.0174,0.00565,-0.01175,-0.0136,-0.0098
+All returning customers,All products,Catalog labels only,Team CNN photos only,AUC,0.66465,0.57243,-0.09221,-0.09547,-0.0889
+All returning customers,All products,Best-sellers + history + labels,... + ResNet-50 photos,Hit@12,0.08875,0.08885,0.0001,-0.00115,0.0014
+All returning customers,All products,Best-sellers + history + labels,... + ResNet-50 photos,AUC,0.78485,0.78681,0.00195,0.00168,0.00225
+All returning customers,All products,Best-sellers + history + labels,... + team CNN photos,Hit@12,0.08875,0.08925,0.0005,-0.00055,0.0016
+All returning customers,All products,Best-sellers + history + labels,... + team CNN photos,AUC,0.78485,0.78593,0.00108,0.00089,0.00129
+All returning customers,Brand-new products,Catalog labels only,ResNet-50 photos only,Hit@12,0.04476,0.01705,-0.02772,-0.03305,-0.02251
+All returning customers,Brand-new products,Catalog labels only,ResNet-50 photos only,AUC,0.68295,0.57373,-0.10921,-0.11563,-0.10241
+All returning customers,Brand-new products,Catalog labels only,Team CNN photos only,Hit@12,0.04476,0.01002,-0.03474,-0.04008,-0.02953
+All returning customers,Brand-new products,Catalog labels only,Team CNN photos only,AUC,0.68295,0.5661,-0.11685,-0.12377,-0.11056
+All returning customers,Brand-new products,Best-sellers + history + labels,... + ResNet-50 photos,Hit@12,0.06376,0.06129,-0.00247,-0.00547,0.00039
+All returning customers,Brand-new products,Best-sellers + history + labels,... + ResNet-50 photos,AUC,0.6855,0.68582,0.00032,-0.00156,0.00225
+All returning customers,Brand-new products,Best-sellers + history + labels,... + team CNN photos,Hit@12,0.06376,0.06246,-0.0013,-0.00403,0.00117
+All returning customers,Brand-new products,Best-sellers + history + labels,... + team CNN photos,AUC,0.6855,0.68733,0.00183,0.00036,0.00319
+Customers the churn model flagged at risk,All products,Catalog labels only,ResNet-50 photos only,Hit@12,0.01936,0.01895,-0.00041,-0.00448,0.00367
+Customers the churn model flagged at risk,All products,Catalog labels only,ResNet-50 photos only,AUC,0.64186,0.57829,-0.06356,-0.0708,-0.05638
+Customers the churn model flagged at risk,All products,Catalog labels only,Team CNN photos only,Hit@12,0.01936,0.01182,-0.00754,-0.01121,-0.00367
+Customers the churn model flagged at risk,All products,Catalog labels only,Team CNN photos only,AUC,0.64186,0.56497,-0.07689,-0.08397,-0.06981
+Customers the churn model flagged at risk,All products,Best-sellers + history + labels,... + ResNet-50 photos,Hit@12,0.06866,0.06989,0.00122,-0.00143,0.00388
+Customers the churn model flagged at risk,All products,Best-sellers + history + labels,... + ResNet-50 photos,AUC,0.78793,0.78964,0.00171,0.00109,0.00237
+Customers the churn model flagged at risk,All products,Best-sellers + history + labels,... + team CNN photos,Hit@12,0.06866,0.06968,0.00102,-0.00102,0.00326
+Customers the churn model flagged at risk,All products,Best-sellers + history + labels,... + team CNN photos,AUC,0.78793,0.78856,0.00063,7e-05,0.00116
+Customers the churn model flagged at risk,Brand-new products,Catalog labels only,ResNet-50 photos only,Hit@12,0.04162,0.01749,-0.02413,-0.03498,-0.01327
+Customers the churn model flagged at risk,Brand-new products,Catalog labels only,ResNet-50 photos only,AUC,0.6494,0.55605,-0.09334,-0.1064,-0.0789
+Customers the churn model flagged at risk,Brand-new products,Catalog labels only,Team CNN photos only,Hit@12,0.04162,0.01146,-0.03016,-0.04101,-0.0193
+Customers the churn model flagged at risk,Brand-new products,Catalog labels only,Team CNN photos only,AUC,0.6494,0.55152,-0.09788,-0.1138,-0.08267
+Customers the churn model flagged at risk,Brand-new products,Best-sellers + history + labels,... + ResNet-50 photos,Hit@12,0.04946,0.04584,-0.00362,-0.01025,0.00241
+Customers the churn model flagged at risk,Brand-new products,Best-sellers + history + labels,... + ResNet-50 photos,AUC,0.64991,0.64744,-0.00247,-0.0079,0.00265
+Customers the churn model flagged at risk,Brand-new products,Best-sellers + history + labels,... + team CNN photos,Hit@12,0.04946,0.04765,-0.00181,-0.00784,0.00483
+Customers the churn model flagged at risk,Brand-new products,Best-sellers + history + labels,... + team CNN photos,AUC,0.64991,0.64864,-0.00126,-0.00569,0.00363

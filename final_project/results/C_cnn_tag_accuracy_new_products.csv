@@ -1,0 +1,6 @@
+Attribute,Classes,CNN tag accuracy on test-week new products,Majority-class accuracy
+product_group,9,0.922,0.3898
+product_type,31,0.7556,0.1859
+colour,13,0.7601,0.3073
+pattern,9,0.7046,0.5397
+index_group,5,0.7031,0.3778

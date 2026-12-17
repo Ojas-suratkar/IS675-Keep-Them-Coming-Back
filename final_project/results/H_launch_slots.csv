@@ -1,0 +1,41 @@
+Week,Launch slots,Launches ranked by,MAP@12 returning customers,Hit@12 returning customers,Launch hit rate (customers who bought a launch),Customers who bought a launch
+val,0,photo similarity (02 fingerprint),0.0355,0.12575,0.00336,2380
+val,1,photo similarity (02 fingerprint),0.03536,0.1228,0.00924,2380
+val,2,photo similarity (02 fingerprint),0.0352,0.1198,0.01597,2380
+val,3,photo similarity (02 fingerprint),0.03497,0.11585,0.02269,2380
+val,0,photo attribute match (07),0.0355,0.12575,0.00336,2380
+val,1,photo attribute match (07),0.03536,0.12285,0.0084,2380
+val,2,photo attribute match (07),0.03519,0.1198,0.01513,2380
+val,3,photo attribute match (07),0.03496,0.11585,0.02101,2380
+val,0,description attribute match,0.0355,0.12575,0.00336,2380
+val,1,description attribute match,0.03538,0.1235,0.01597,2380
+val,2,description attribute match,0.03522,0.1202,0.02185,2380
+val,3,description attribute match,0.03499,0.11615,0.02689,2380
+val,0,catalog-label match,0.0355,0.12575,0.00336,2380
+val,1,catalog-label match,0.03536,0.1229,0.00966,2380
+val,2,catalog-label match,0.0352,0.12005,0.01765,2380
+val,3,catalog-label match,0.03497,0.1159,0.02185,2380
+val,0,full-system score,0.0355,0.12575,0.00336,2380
+val,1,full-system score,0.03536,0.1228,0.00882,2380
+val,2,full-system score,0.03519,0.11975,0.01555,2380
+val,3,full-system score,0.03497,0.11605,0.02395,2380
+test,0,photo similarity (02 fingerprint),0.03669,0.13564,0.00092,4346
+test,1,photo similarity (02 fingerprint),0.03651,0.1318,0.01243,4346
+test,2,photo similarity (02 fingerprint),0.03629,0.127,0.02117,4346
+test,3,photo similarity (02 fingerprint),0.03603,0.12223,0.02807,4346
+test,0,photo attribute match (07),0.03669,0.13564,0.00092,4346
+test,1,photo attribute match (07),0.03651,0.1317,0.0122,4346
+test,2,photo attribute match (07),0.03629,0.12668,0.01887,4346
+test,3,photo attribute match (07),0.03603,0.12205,0.02761,4346
+test,0,description attribute match,0.03669,0.13564,0.00092,4346
+test,1,description attribute match,0.03653,0.13202,0.01657,4346
+test,2,description attribute match,0.03632,0.12765,0.02945,4346
+test,3,description attribute match,0.03607,0.123,0.03866,4346
+test,0,catalog-label match,0.03669,0.13564,0.00092,4346
+test,1,catalog-label match,0.03649,0.13117,0.00575,4346
+test,2,catalog-label match,0.03627,0.12664,0.01611,4346
+test,3,catalog-label match,0.03602,0.12217,0.02669,4346
+test,0,full-system score,0.03669,0.13564,0.00092,4346
+test,1,full-system score,0.0365,0.1316,0.01035,4346
+test,2,full-system score,0.03628,0.12696,0.02002,4346
+test,3,full-system score,0.03603,0.12227,0.02807,4346

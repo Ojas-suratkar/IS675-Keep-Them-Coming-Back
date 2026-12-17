@@ -1,0 +1,14 @@
+Model,From,To,AUC from,AUC to,AUC gain,AUC gain 95% CI low,AUC gain 95% CI high,F1 from,F1 to,F1 gain
+Logistic Regression,Baseline,+ Team CNN photos,0.74202,0.74246,0.00043,0.00017,0.00071,0.53102,0.53208,0.00105
+Logistic Regression,Baseline,+ ResNet-50 photos,0.74202,0.74268,0.00066,0.00037,0.00098,0.53102,0.53228,0.00125
+Decision Tree,Baseline,+ Team CNN photos,0.74094,0.7403,-0.00064,-0.00132,0.0,0.52957,0.52964,8e-05
+Decision Tree,Baseline,+ ResNet-50 photos,0.74094,0.73974,-0.0012,-0.00189,-0.00055,0.52957,0.52891,-0.00065
+Random Forest,Baseline,+ Team CNN photos,0.74444,0.74463,0.00019,-0.00013,0.00048,0.53156,0.53298,0.00142
+Random Forest,Baseline,+ ResNet-50 photos,0.74444,0.74493,0.00049,0.00016,0.00081,0.53156,0.5322,0.00064
+Gradient Boosted Trees,Baseline,+ Team CNN photos,0.7454,0.74557,0.00017,-0.00015,0.00049,0.53298,0.53344,0.00046
+Gradient Boosted Trees,Baseline,+ ResNet-50 photos,0.7454,0.74571,0.00031,1e-05,0.00065,0.53298,0.53354,0.00057
+Neural Network (MLP),Baseline,+ Team CNN photos,0.74457,0.7448,0.00024,-0.00014,0.00062,0.53196,0.53338,0.00141
+Neural Network (MLP),Baseline,+ ResNet-50 photos,0.74457,0.74503,0.00046,6e-05,0.00089,0.53196,0.53232,0.00036
+Gradient Boosted Trees,Baseline,+ Catalog labels,0.7454,0.74558,0.00018,-0.00017,0.00048,0.53298,0.53225,-0.00073
+Gradient Boosted Trees,+ Catalog labels,+ Catalog + Team CNN,0.74558,0.74563,5e-05,-0.00019,0.00028,0.53225,0.53374,0.0015
+Gradient Boosted Trees,+ Catalog labels,+ Catalog + ResNet-50,0.74558,0.74581,0.00022,-2e-05,0.0005,0.53225,0.53327,0.00102

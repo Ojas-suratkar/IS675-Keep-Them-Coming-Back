@@ -1,0 +1,3 @@
+Check,Customers,Lapse rate,ROC-AUC,Lapse rate in top 10% risk
+"held-out 20% of customers, snapshot Jul 22",102023,0.6828,0.6973,0.8887
+"later snapshot Aug 19 (out of time, model not refit)",523673,0.6923,0.6907,0.8742

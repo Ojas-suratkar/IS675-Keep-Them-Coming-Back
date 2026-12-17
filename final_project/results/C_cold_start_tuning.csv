@@ -1,0 +1,13 @@
+Version,Model,Val MAP@12,Train time (s)
+A: catalog labels,Logistic Regression (C=0.01),0.01261,0.09624
+A: catalog labels,Logistic Regression (C=1),0.01254,0.08736
+A: catalog labels,Gradient Boosted Trees,0.01283,1.23662
+B: CNN photo tags,Logistic Regression (C=0.01),0.01407,0.08769
+B: CNN photo tags,Logistic Regression (C=1),0.01407,0.08331
+B: CNN photo tags,Gradient Boosted Trees,0.0143,1.2443
+C: CNN photo tags + photo similarity,Logistic Regression (C=0.01),0.01782,0.12266
+C: CNN photo tags + photo similarity,Logistic Regression (C=1),0.01788,0.12035
+C: CNN photo tags + photo similarity,Gradient Boosted Trees,0.0178,1.28996
+D: catalog labels + photo similarity,Logistic Regression (C=0.01),0.01933,0.11347
+D: catalog labels + photo similarity,Logistic Regression (C=1),0.01935,0.11629
+D: catalog labels + photo similarity,Gradient Boosted Trees,0.01963,1.26102

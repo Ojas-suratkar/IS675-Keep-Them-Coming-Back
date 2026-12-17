@@ -1,0 +1,7 @@
+Model,Config,"Val mean accuracy (3 epochs, half data)",Secs,"Val mean accuracy (2 epochs, half data)"
+Small CNN,"{""opt"": ""adam"", ""lr"": 0.002, ""bs"": 256, ""drop"": 0.3, ""blocks"": 3}",0.4746,37.423,
+Small CNN,"{""opt"": ""adam"", ""lr"": 0.002, ""bs"": 128, ""drop"": 0.3, ""blocks"": 4}",0.5876,37.5776,
+Small CNN,"{""opt"": ""sgd"", ""lr"": 0.05, ""bs"": 256, ""drop"": 0.3, ""blocks"": 4}",0.4649,33.5809,
+Small CNN,"{""opt"": ""adam"", ""lr"": 0.005, ""bs"": 256, ""drop"": 0.5, ""blocks"": 4}",0.5177,33.1482,
+ResNet-18,"{""opt"": ""adamw"", ""lr"": 0.0003, ""bs"": 128}",,53.1039,0.7018
+ResNet-18,"{""opt"": ""adamw"", ""lr"": 0.001, ""bs"": 128}",,52.2894,0.7178

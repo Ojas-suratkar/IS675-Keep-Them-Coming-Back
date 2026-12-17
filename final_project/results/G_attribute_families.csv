@@ -1,0 +1,9 @@
+Family,attributes,photo_median,photo_min,photo_max,catalog_median,photo beats catalog
+Neckline & collar,8,0.958,0.863,0.983,0.905,8
+Length,6,0.929,0.876,0.965,0.917,5
+Fit & shape,15,0.928,0.782,0.97,0.895,13
+Warmth,2,0.921,0.919,0.922,0.94,0
+Sleeves & straps,9,0.916,0.852,0.964,0.872,9
+Closures,9,0.895,0.864,0.921,0.882,5
+Fabric & texture,28,0.892,0.746,0.985,0.898,9
+Details,16,0.892,0.79,0.997,0.892,10

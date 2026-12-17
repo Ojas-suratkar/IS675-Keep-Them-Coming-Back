@@ -1,0 +1,4 @@
+Split,Train launches,Test launches,R2 no photo,R2 + photo,R2 gain,R2 gain CI low,R2 gain CI high,Spearman no photo,Spearman + photo,Spearman gain CI low,Spearman gain CI high
+Test June,6633,2105,0.6696,0.6712,0.0017,-0.0064,0.0094,0.8227,0.8215,-0.0062,0.0037
+Test Jul-Aug (main),9019,5242,0.6136,0.6292,0.0156,0.011,0.0204,0.8019,0.8074,0.0028,0.0082
+Test August,11098,2735,0.5984,0.6054,0.007,0.0005,0.0134,0.8068,0.8085,-0.0019,0.0057

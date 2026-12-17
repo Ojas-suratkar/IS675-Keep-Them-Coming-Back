@@ -1,0 +1,9 @@
+Model,MAP@12,Hit@12,MAP@12 (all buyers incl. new customers),Accuracy,Precision,Recall,F1,ROC-AUC,Train time (s),Params
+Baseline: last week's best-sellers,0.00916,0.06477,0.00875,,,,,,,
+Logistic Regression,0.03213,0.12619,0.02514,0.63393,0.01135,0.74942,0.02235,0.78109,0.08254,"{""C"": 1.0}"
+Decision Tree,0.03211,0.12266,0.02513,0.68544,0.01195,0.67735,0.02349,0.76854,0.94049,"{""max_depth"": 10, ""min_samples_leaf"": 100}"
+Random Forest,0.03641,0.13247,0.02819,0.84148,0.02008,0.57297,0.0388,0.79969,5.80519,"{""n_estimators"": 300, ""max_depth"": 18, ""min_samples_leaf"": 50, ""max_features"": ""sqrt""}"
+Gradient Boosted Trees,0.03678,0.13316,0.02846,0.81168,0.01823,0.6192,0.03542,0.80681,11.10615,"{""lr"": 0.05, ""leaves"": 63, ""cat"": true}"
+Neural Network (PyTorch MLP),0.0337,0.13072,0.02626,0.71767,0.01368,0.69705,0.02684,0.79709,4.03582,"{""opt"": ""sgd"", ""lr"": 0.05, ""bs"": 4096, ""layers"": [256, 128, 64], ""drop"": 0.1, ""epochs"": 15}"
+Gradient Boosted Trees without CNN style features (ablation),0.03627,0.13198,0.02809,,,,,,7.67781,
+"Gradient Boosted Trees without any photo input (ablation: no CNN features, no look-alike candidates)",0.0355,0.1296,0.02755,,,,,,7.67781,

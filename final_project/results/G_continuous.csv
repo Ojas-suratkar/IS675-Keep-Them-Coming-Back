@@ -1,0 +1,4 @@
+Measure,Products (scored),Spearman photo,Spearman catalog,Spearman both
+Season (summer share - winter share),28722,0.499,0.4532,0.5319
+Price level within type,33114,0.4061,0.4299,0.5322
+Launch strength within type (first 4 weeks),28522,0.4874,0.6356,0.6558

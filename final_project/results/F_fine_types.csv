@@ -1,0 +1,7 @@
+Type,Products scored,Recall (photo fingerprint probe),Network's own type head has this class
+Hoodie,792,0.601,False
+Sweater,3034,0.934,True
+Cardigan,561,0.332,False
+Blazer,494,0.832,False
+Coat,182,0.137,False
+Jacket,1493,0.899,True

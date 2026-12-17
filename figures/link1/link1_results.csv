@@ -1,0 +1,19 @@
+Model,Features,n_features,Accuracy,Precision,Recall,F1,AUC,Train time (s)
+Logistic Regression,Baseline,46,0.6886,0.4456,0.657,0.531,0.742,1.1388
+Logistic Regression,+ Team CNN photos,64,0.6882,0.4455,0.6605,0.5321,0.7425,1.2174
+Logistic Regression,+ ResNet-50 photos,64,0.6882,0.4455,0.6611,0.5323,0.7427,1.2399
+Decision Tree,Baseline,46,0.6952,0.452,0.6392,0.5296,0.7409,5.1334
+Decision Tree,+ Team CNN photos,64,0.6804,0.4377,0.6705,0.5296,0.7403,16.7386
+Decision Tree,+ ResNet-50 photos,64,0.6933,0.4499,0.6416,0.5289,0.7397,17.1413
+Random Forest,Baseline,46,0.6921,0.4492,0.651,0.5316,0.7444,88.9917
+Random Forest,+ Team CNN photos,64,0.6931,0.4505,0.6525,0.533,0.7446,157.4806
+Random Forest,+ ResNet-50 photos,64,0.6931,0.4503,0.6505,0.5322,0.7449,145.7855
+Gradient Boosted Trees,Baseline,46,0.6885,0.4459,0.6622,0.533,0.7454,12.8136
+Gradient Boosted Trees,+ Team CNN photos,64,0.6887,0.4462,0.663,0.5334,0.7456,17.3055
+Gradient Boosted Trees,+ ResNet-50 photos,64,0.6887,0.4462,0.6633,0.5335,0.7457,14.9745
+Neural Network (MLP),Baseline,46,0.6949,0.4521,0.6461,0.532,0.7446,49.5636
+Neural Network (MLP),+ Team CNN photos,64,0.6899,0.4473,0.6605,0.5334,0.7448,49.7844
+Neural Network (MLP),+ ResNet-50 photos,64,0.6888,0.4461,0.6598,0.5323,0.745,49.9482
+Gradient Boosted Trees,+ Catalog labels,64,0.6873,0.4446,0.6629,0.5322,0.7456,17.0248
+Gradient Boosted Trees,+ Catalog + Team CNN,82,0.6886,0.4462,0.664,0.5337,0.7456,18.0477
+Gradient Boosted Trees,+ Catalog + ResNet-50,82,0.6884,0.4458,0.6634,0.5333,0.7458,17.3217

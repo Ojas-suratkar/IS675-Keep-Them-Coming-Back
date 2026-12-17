@@ -1,0 +1,7 @@
+Comparison,A,B,val: MAP@12 difference (A - B),val: 95% CI low,val: 95% CI high,val: relative to B,val: clear (CI excludes 0),test: MAP@12 difference (A - B),test: 95% CI low,test: 95% CI high,test: relative to B,test: clear (CI excludes 0)
+Photo tags instead of catalog labels (trained),B: CNN photo tags,A: catalog labels,0.00148,-0.00078,0.00395,0.11504,False,0.00189,-0.00046,0.00425,0.16895,False
+Photo tags instead of catalog labels (no-model rule),"Rule: attribute match, CNN tags (no model)","Rule: attribute match, catalog labels (no model)",-0.00022,-0.00239,0.00205,-0.01681,False,-0.00201,-0.0048,0.00057,-0.1243,False
+Photo tags + similarity vs catalog labels,C: CNN photo tags + photo similarity,A: catalog labels,0.00506,0.0025,0.00767,0.39424,True,0.01081,0.00738,0.01431,0.96877,True
+Adding photo similarity to photo tags,C: CNN photo tags + photo similarity,B: CNN photo tags,0.00358,0.00087,0.0062,0.25039,True,0.00893,0.00578,0.01222,0.68422,True
+Adding photo similarity to catalog labels,D: catalog labels + photo similarity,A: catalog labels,0.0068,0.00421,0.0094,0.5303,True,0.00748,0.00475,0.01026,0.67019,True
+Photo tags vs random order,B: CNN photo tags,Random order,0.01029,0.00812,0.01243,2.56222,True,0.00751,0.00491,0.01031,1.35618,True

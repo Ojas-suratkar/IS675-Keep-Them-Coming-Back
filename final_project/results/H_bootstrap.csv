@@ -1,0 +1,10 @@
+Full system minus,Kind,Returning: MAP@12 difference,Returning: 95% CI low,Returning: 95% CI high,Returning: % of full-system MAP,All buyers: MAP@12 difference,All buyers: 95% CI low,All buyers: 95% CI high
+Last week's best-sellers (everyone),base,0.02754,0.02613,0.02889,75.04809,0.01998,0.01909,0.02106
+No photos at all,photo,0.00044,-2e-05,0.00093,1.18652,0.00031,0.0,0.00062
+No style fingerprint (02): photo look-alikes and photo similarity,photo,0.00069,0.00027,0.00115,1.86967,0.00049,0.00018,0.00078
+No photo attribute taste (07 attribute bank),photo,-0.00031,-0.00066,6e-05,-0.84153,-0.00022,-0.00049,3e-05
+Photo attributes swapped for written-description attributes,swap,-0.00033,-0.00075,0.00012,-0.88876,-0.00023,-0.00054,6e-05
+"No customer table (age, club, news, churn risk, age-band best-sellers)",tab,0.00083,0.0004,0.00119,2.27005,0.00093,0.00059,0.00127
+No churn-risk score,tab,0.00014,-0.00022,0.00047,0.38709,0.0001,-0.00015,0.00034
+No new-launch candidates,launch,-0.00031,-0.00074,8e-05,-0.8339,-0.00022,-0.0005,4e-05
+Part B recommender (04 features and candidates),partb,0.0003,-0.00016,0.00072,0.80809,0.00055,0.00023,0.00087

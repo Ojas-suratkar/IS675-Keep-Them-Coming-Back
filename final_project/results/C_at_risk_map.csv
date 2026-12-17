@@ -1,0 +1,3 @@
+Group,Customers,A: catalog labels,B: CNN photo tags,C: CNN photo tags + photo similarity,D: catalog labels + photo similarity,E: photo similarity only (no model),"Rule: attribute match, catalog labels (no model)","Rule: attribute match, CNN tags (no model)",Random order
+At risk (bottom third of predicted return),580,0.0136,0.01569,0.02212,0.01616,0.02404,0.01699,0.01841,0.00221
+Other customers,3766,0.01079,0.01264,0.02195,0.01902,0.02309,0.01604,0.0135,0.00605

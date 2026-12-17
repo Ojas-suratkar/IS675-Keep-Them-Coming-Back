@@ -1,0 +1,16 @@
+Model,Params,Val macro-F1 (product_group),Secs
+Logistic Regression,"{""C"": 0.1}",0.6902,0.5317
+Logistic Regression,"{""C"": 1.0}",0.684,0.9965
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.5626,3.1519
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 20}",0.5683,3.0604
+Decision Tree,"{""max_depth"": 16, ""min_samples_leaf"": 5}",0.567,3.9978
+Decision Tree,"{""max_depth"": 16, ""min_samples_leaf"": 20}",0.5735,3.5054
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.5628,4.1767
+Decision Tree,"{""max_depth"": null, ""min_samples_leaf"": 20}",0.5718,3.5778
+Random Forest,"{""n_estimators"": 200, ""max_depth"": null, ""max_features"": ""sqrt""}",0.7624,3.5844
+Random Forest,"{""n_estimators"": 300, ""max_depth"": 25, ""max_features"": ""sqrt""}",0.7615,5.4758
+Random Forest,"{""n_estimators"": 200, ""max_depth"": null, ""max_features"": 0.1}",0.7587,8.2438
+Gradient Boosted Trees,"{""learning_rate"": 0.05, ""num_leaves"": 15, ""colsample_bytree"": 0.5}",0.8033,25.5947
+Gradient Boosted Trees,"{""learning_rate"": 0.05, ""num_leaves"": 31, ""colsample_bytree"": 0.5}",0.8,26.511
+Gradient Boosted Trees,"{""learning_rate"": 0.1, ""num_leaves"": 15, ""colsample_bytree"": 0.5}",0.7963,13.7854
+Gradient Boosted Trees,"{""learning_rate"": 0.1, ""num_leaves"": 31, ""colsample_bytree"": 0.5}",0.7953,14.9864

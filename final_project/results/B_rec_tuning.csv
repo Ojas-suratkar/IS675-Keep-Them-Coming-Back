@@ -1,0 +1,25 @@
+Model,Params,Val MAP@12,Val ROC-AUC,Train time (s)
+Logistic Regression,"{""C"": 0.01}",0.03087,0.79342,0.08142
+Logistic Regression,"{""C"": 0.1}",0.03092,0.79336,0.08524
+Logistic Regression,"{""C"": 1.0}",0.03092,0.79335,0.08254
+Decision Tree,"{""max_depth"": 6, ""min_samples_leaf"": 100}",0.0318,0.7928,0.62163
+Decision Tree,"{""max_depth"": 6, ""min_samples_leaf"": 500}",0.03187,0.79321,0.59869
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 100}",0.03213,0.79506,0.94049
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 500}",0.03163,0.79704,0.84665
+Decision Tree,"{""max_depth"": 14, ""min_samples_leaf"": 100}",0.03147,0.79141,1.1039
+Decision Tree,"{""max_depth"": 14, ""min_samples_leaf"": 500}",0.03165,0.79681,0.88215
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 12, ""min_samples_leaf"": 50, ""max_features"": ""sqrt""}",0.03443,0.81055,3.42301
+Random Forest,"{""n_estimators"": 300, ""max_depth"": 18, ""min_samples_leaf"": 50, ""max_features"": ""sqrt""}",0.03469,0.81309,5.80519
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 18, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.03468,0.81365,7.62893
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 15, ""cat"": false}",0.0347,0.81772,6.82718
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 15, ""cat"": true}",0.03518,0.81779,6.9687
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 31, ""cat"": false}",0.03517,0.82044,9.79666
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 31, ""cat"": true}",0.03526,0.81886,7.03375
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 63, ""cat"": false}",0.03478,0.81958,11.50716
+Gradient Boosted Trees,"{""lr"": 0.05, ""leaves"": 63, ""cat"": true}",0.03567,0.81931,11.10615
+Gradient Boosted Trees,"{""lr"": 0.1, ""leaves"": 31, ""cat"": false}",0.03458,0.81663,3.76948
+Neural Network (PyTorch MLP),"{""opt"": ""adam"", ""lr"": 0.001, ""bs"": 1024, ""layers"": [128, 64], ""drop"": 0.2, ""epochs"": 15}",0.03242,0.80693,2.56681
+Neural Network (PyTorch MLP),"{""opt"": ""adam"", ""lr"": 0.003, ""bs"": 4096, ""layers"": [256, 128, 64], ""drop"": 0.3, ""epochs"": 15}",0.03236,0.80845,3.06931
+Neural Network (PyTorch MLP),"{""opt"": ""sgd"", ""lr"": 0.02, ""bs"": 1024, ""layers"": [128, 64], ""drop"": 0.2, ""epochs"": 15}",0.0325,0.80821,3.50198
+Neural Network (PyTorch MLP),"{""opt"": ""sgd"", ""lr"": 0.05, ""bs"": 4096, ""layers"": [256, 128, 64], ""drop"": 0.1, ""epochs"": 15}",0.03266,0.80716,4.03582
+Neural Network (PyTorch MLP),"{""opt"": ""adam"", ""lr"": 0.001, ""bs"": 512, ""layers"": [256, 128], ""drop"": 0.3, ""epochs"": 15}",0.03257,0.80968,3.36109

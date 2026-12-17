@@ -1,0 +1,2 @@
+Features,top-1 (plain argmax),top-1,top-3,balanced (mean recall)
+photo,0.736,0.7056,0.901,0.7039

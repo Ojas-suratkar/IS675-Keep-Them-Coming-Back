@@ -1,0 +1,8 @@
+{
+ "candidates": 29197,
+ "brand_new": 3894,
+ "train_customers": 10000,
+ "test_customers": 20000,
+ "train_pairs": 886202,
+ "minutes": 3.0752970298131306
+}

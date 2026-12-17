@@ -1,0 +1,11 @@
+System,Kind,MAP@12 all buyers,MAP@12 returning customers,Hit@12 returning customers,MAP@12 new or lapsed customers,Launch hit rate (customers who bought a launch),Share of top-12 slots given to launches
+Full system,full,0.02873,0.03669,0.13564,0.00891,0.00092,0.00151
+Last week's best-sellers (everyone),base,0.00875,0.00916,0.06477,0.00773,0.0,0.0
+No photos at all,photo,0.02842,0.03626,0.1342,0.00891,0.0,0.00011
+No style fingerprint (02): photo look-alikes and photo similarity,photo,0.02824,0.03601,0.13403,0.00891,0.00069,0.00169
+No photo attribute taste (07 attribute bank),photo,0.02895,0.037,0.13515,0.00891,0.00092,0.00132
+Photo attributes swapped for written-description attributes,swap,0.02896,0.03702,0.13696,0.00891,0.00161,0.00269
+"No customer table (age, club, news, churn risk, age-band best-sellers)",tab,0.0278,0.03586,0.12879,0.00773,0.00092,0.00118
+No churn-risk score,tab,0.02863,0.03655,0.13592,0.00891,0.00092,0.00152
+No new-launch candidates,launch,0.02895,0.037,0.13531,0.00891,0.0,0.0
+Part B recommender (04 features and candidates),partb,0.02818,0.0364,0.13206,0.00773,0.0,0.0

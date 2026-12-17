@@ -1,0 +1,11 @@
+Features,Spearman,Within-type Spearman,Top-10% hit,R2
+Random guess,0.0,0.0,0.1,
+Catalog labels only,0.7862,0.6635,0.3492,0.5975
+Catalog labels + ResNet-50 photo,0.7923,0.6645,0.3721,0.6106
+Team CNN photo only,0.4991,0.2809,0.2214,0.2109
+ResNet-50 photo only,0.5018,0.3311,0.229,0.2094
+Everything known at launch (no photo),0.8019,0.6866,0.4065,0.6136
+Everything + team CNN photo,0.8047,0.6892,0.4046,0.6236
+Everything + ResNet-50 photo,0.8074,0.6935,0.4275,0.6292
+ResNet-50 learned photo score only,0.5282,0.3424,0.2061,0.236
+Everything + ResNet-50 learned photo score,0.8015,0.6895,0.3931,0.6117

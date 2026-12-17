@@ -1,0 +1,33 @@
+Target,Family,Products scored,Share positive,Photo fingerprint (512 numbers),CNN's 5 output tags,"Catalog labels (type, group, colour, pattern, audience)",Photo fingerprint + catalog labels,Photo AUC 95% CI low,Photo AUC 95% CI high,Photo adds to catalog labels (AUC),Adds 95% CI low,Adds 95% CI high
+Denim,Detail (from product description),40599,0.0684,0.9848,0.9732,0.9904,0.9953,0.9821,0.9873,0.0049,0.0038,0.0063
+Hood,Detail (from product description),40599,0.0434,0.9782,0.917,0.9682,0.9865,0.9749,0.9818,0.0183,0.0144,0.022
+Bright (vs muted) colour,Style / vibe,16634,0.1293,0.9597,0.8732,0.9807,0.9918,0.9548,0.9651,0.0111,0.0094,0.0133
+High waist,Detail (from product description),40599,0.0494,0.9576,0.94,0.9547,0.9664,0.9544,0.961,0.0117,0.0101,0.0132
+Pockets,Detail (from product description),40599,0.2749,0.9563,0.9254,0.96,0.9699,0.9542,0.9584,0.0099,0.0087,0.0111
+Collar,Detail (from product description),40599,0.1189,0.9559,0.9004,0.9204,0.9623,0.9529,0.9591,0.0419,0.039,0.0452
+Sleeveless,Detail (from product description),40599,0.04,0.9446,0.8624,0.8716,0.9536,0.9394,0.9493,0.082,0.0743,0.0889
+Short sleeves,Detail (from product description),40599,0.0629,0.9442,0.8586,0.8596,0.9492,0.9406,0.947,0.0896,0.0837,0.0961
+Sweatshirt fabric,Detail (from product description),40599,0.0612,0.9351,0.8647,0.9284,0.9556,0.9304,0.9392,0.0273,0.0237,0.0311
+Knitted,Detail (from product description),40599,0.0917,0.9329,0.8882,0.9573,0.9664,0.9277,0.938,0.0091,0.0067,0.0115
+"Warm (padded, quilted, fleece, teddy, faux fur)",Detail (from product description),40599,0.0482,0.9304,0.9121,0.9395,0.9528,0.9234,0.9371,0.0134,0.0082,0.0174
+Long sleeves,Detail (from product description),40599,0.1317,0.9275,0.8686,0.8826,0.9325,0.9248,0.9301,0.0499,0.0472,0.0533
+Wool,Detail (from product description),40599,0.0279,0.9182,0.8487,0.9198,0.9369,0.9095,0.9271,0.0171,0.0112,0.0222
+V-neck,Detail (from product description),40599,0.1009,0.9167,0.8582,0.878,0.9275,0.9131,0.9203,0.0495,0.0459,0.0529
+Lace,Detail (from product description),40599,0.0464,0.9125,0.8655,0.9284,0.9459,0.9039,0.9207,0.0175,0.0119,0.0224
+Belt,Detail (from product description),40599,0.0446,0.9089,0.8245,0.8736,0.9289,0.9007,0.9169,0.0553,0.0488,0.0622
+Drawstring,Detail (from product description),40599,0.0839,0.9011,0.8259,0.8698,0.9161,0.895,0.9068,0.0463,0.0416,0.0506
+Stretch,Detail (from product description),40599,0.0863,0.9004,0.8737,0.8846,0.9095,0.894,0.9076,0.0249,0.0208,0.0292
+Ribbed,Detail (from product description),40599,0.189,0.8989,0.845,0.8882,0.9194,0.895,0.9023,0.0313,0.0287,0.0339
+Zip,Detail (from product description),40599,0.1706,0.8957,0.8544,0.8821,0.914,0.8915,0.8994,0.032,0.0294,0.0346
+Slim / fitted,Detail (from product description),40599,0.107,0.8811,0.7973,0.8241,0.8947,0.8756,0.8863,0.0706,0.0662,0.0748
+Buttons,Detail (from product description),40599,0.2362,0.8806,0.8146,0.8666,0.9027,0.8771,0.8841,0.0361,0.034,0.0383
+Sells mainly in summer (vs winter),Season / price / trend,12377,0.7562,0.8701,0.7919,0.8465,0.8865,0.8634,0.8765,0.04,0.034,0.0452
+"Dressy fabric (satin, chiffon, crepe)",Detail (from product description),40599,0.0605,0.8462,0.8047,0.8579,0.8749,0.8377,0.8523,0.017,0.0133,0.0208
+Cotton,Detail (from product description),40599,0.3159,0.828,0.7753,0.8203,0.857,0.8243,0.8327,0.0368,0.035,0.0392
+Smart / tailored (vs casual / street),Style / vibe,5802,0.5462,0.8254,0.6517,0.769,0.8602,0.8144,0.8351,0.0911,0.0836,0.1007
+Loose / oversized fit,Detail (from product description),40599,0.0366,0.825,0.7491,0.7649,0.8314,0.8144,0.8347,0.0666,0.0587,0.0756
+Basic (vs fancy) jersey,Style / vibe,11884,0.2931,0.8169,0.7356,0.8439,0.896,0.8079,0.8243,0.0522,0.0471,0.0571
+Straight cut,Detail (from product description),40599,0.0659,0.8119,0.7585,0.7901,0.8289,0.8041,0.8218,0.0388,0.0331,0.0446
+Premium vs budget price for its type,Season / price / trend,23769,0.5166,0.7729,0.6992,0.7784,0.8434,0.7665,0.7788,0.065,0.0609,0.0688
+Launch is a top-20% seller of its type (first 4 weeks),Season / price / trend,30927,0.2095,0.7182,0.6895,0.7775,0.7903,0.7113,0.7245,0.0127,0.01,0.0159
+Fashion-forward line (vs everyday basics),Style / vibe,8805,0.3783,0.6946,0.6141,0.7478,0.7856,0.6848,0.7051,0.0379,0.0313,0.0439

@@ -1,0 +1,5 @@
+Inputs,Spearman correlation with within-type price
+Photo fingerprint (512 numbers),0.4193
+CNN's 5 output tags,0.3004
+"Catalog labels (type, group, colour, pattern, audience)",0.434
+Photo fingerprint + catalog labels,0.5439

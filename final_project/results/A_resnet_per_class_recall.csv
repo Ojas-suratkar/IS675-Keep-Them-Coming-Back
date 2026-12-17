@@ -1,0 +1,68 @@
+Attribute,Class,Test images,Recall
+product_group,Accessories,450,0.933
+product_group,Garment Full body,450,0.88
+product_group,Garment Lower body,450,0.904
+product_group,Garment Upper body,450,0.884
+product_group,Nightwear,272,0.893
+product_group,Shoes,450,0.973
+product_group,Socks & Tights,349,0.96
+product_group,Swimwear,450,0.931
+product_group,Underwear,450,0.898
+product_type,Bag,62,0.823
+product_type,Bikini top,132,0.909
+product_type,Blouse,48,0.521
+product_type,Boots,90,0.756
+product_type,Bra,198,0.869
+product_type,Dress,366,0.902
+product_type,Earring,51,0.882
+product_type,Garment Set,38,0.447
+product_type,Hat/beanie,50,0.74
+product_type,Jacket,37,0.459
+product_type,Jumpsuit/Playsuit,36,0.583
+product_type,Leggings/Tights,53,0.453
+product_type,Other,613,0.78
+product_type,Other accessories,42,0.214
+product_type,Pyjama jumpsuit/playsuit,63,0.794
+product_type,Pyjama set,152,0.901
+product_type,Sandals,66,0.621
+product_type,Scarf,44,0.727
+product_type,Shirt,45,0.778
+product_type,Shorts,71,0.69
+product_type,Skirt,72,0.806
+product_type,Sneakers,145,0.91
+product_type,Socks,269,0.955
+product_type,Sweater,89,0.787
+product_type,Swimsuit,105,0.867
+product_type,Swimwear bottom,175,0.966
+product_type,T-shirt,80,0.775
+product_type,Top,39,0.051
+product_type,Trousers,252,0.853
+product_type,Underwear Tights,80,0.888
+product_type,Underwear bottom,208,0.938
+colour,Beige,95,0.358
+colour,Black,846,0.935
+colour,Blue,95,0.516
+colour,Dark Blue,414,0.824
+colour,Dark Grey,89,0.225
+colour,Dark Red,98,0.592
+colour,Grey,151,0.53
+colour,Light Beige,103,0.32
+colour,Light Blue,89,0.539
+colour,Light Pink,266,0.508
+colour,Other,1073,0.762
+colour,Red,102,0.676
+colour,White,350,0.697
+pattern,All over pattern,785,0.836
+pattern,Denim,113,0.858
+pattern,Lace,88,0.205
+pattern,Melange,133,0.233
+pattern,Mixed solid/pattern,75,0.24
+pattern,Other,572,0.392
+pattern,Placement print,73,0.247
+pattern,Solid,1761,0.85
+pattern,Stripe,171,0.684
+index_group,Baby/Children,1288,0.868
+index_group,Divided,368,0.37
+index_group,Ladieswear,1666,0.857
+index_group,Menswear,342,0.749
+index_group,Sport,107,0.533

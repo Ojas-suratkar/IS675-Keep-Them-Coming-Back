@@ -1,0 +1,9 @@
+Version,Model (picked on validation),Val MAP@12,Test MAP@12,Test Hit@12,Train time (s),Test MAP@12 95% CI low,Test MAP@12 95% CI high
+A: catalog labels,Gradient Boosted Trees,0.01283,0.01116,0.05131,1.23662,0.00928,0.0134
+B: CNN photo tags,Gradient Boosted Trees,0.0143,0.01305,0.06029,1.2443,0.01095,0.01523
+C: CNN photo tags + photo similarity,Logistic Regression (C=1),0.01788,0.02197,0.08076,0.12035,0.01897,0.02528
+D: catalog labels + photo similarity,Gradient Boosted Trees,0.01963,0.01864,0.07202,1.26102,0.01565,0.02172
+E: photo similarity only (no model),none,0.0171,0.02322,0.08445,,0.01988,0.02669
+"Rule: attribute match, catalog labels (no model)",none,0.01333,0.01617,0.06995,,0.01381,0.01879
+"Rule: attribute match, CNN tags (no model)",none,0.01311,0.01416,0.0688,,0.01187,0.01658
+Random order,none,0.00401,0.00554,0.02393,,0.00398,0.00726

@@ -1,0 +1,31 @@
+Group,Products,Method,Customers,AUC,Hit@12,Hit@12 vs random (x)
+All returning customers,All products,Random picks,20000,0.5,0.0017,1.0
+All returning customers,All products,Best-sellers,20000,0.7518,0.0548,31.6119
+All returning customers,All products,Catalog labels only,20000,0.6646,0.0174,10.0282
+All returning customers,All products,Team CNN photos only,20000,0.5724,0.0056,3.2563
+All returning customers,All products,ResNet-50 photos only,20000,0.5846,0.0118,6.8007
+All returning customers,All products,Best-sellers + history + labels,20000,0.7849,0.0888,51.1497
+All returning customers,All products,... + team CNN photos,20000,0.7859,0.0892,51.4378
+All returning customers,All products,... + ResNet-50 photos,20000,0.7868,0.0888,51.2073
+All returning customers,Brand-new products,Random picks,7685,0.5,0.0063,1.0
+All returning customers,Brand-new products,Catalog labels only,7685,0.6829,0.0448,7.0675
+All returning customers,Brand-new products,Team CNN photos only,7685,0.5661,0.01,1.582
+All returning customers,Brand-new products,ResNet-50 photos only,7685,0.5737,0.017,2.6914
+All returning customers,Brand-new products,Best-sellers + history + labels,7685,0.6855,0.0638,10.0671
+All returning customers,Brand-new products,... + team CNN photos,7685,0.6873,0.0625,9.8616
+All returning customers,Brand-new products,... + ResNet-50 photos,7685,0.6858,0.0613,9.6767
+Customers the churn model flagged at risk,All products,Random picks,4908,0.5,0.0015,1.0
+Customers the churn model flagged at risk,All products,Best-sellers,4908,0.7629,0.045,30.9857
+Customers the churn model flagged at risk,All products,Catalog labels only,4908,0.6419,0.0194,13.3197
+Customers the churn model flagged at risk,All products,Team CNN photos only,4908,0.565,0.0118,8.132
+Customers the churn model flagged at risk,All products,ResNet-50 photos only,4908,0.5783,0.0189,13.0392
+Customers the churn model flagged at risk,All products,Best-sellers + history + labels,4908,0.7879,0.0687,47.2497
+Customers the churn model flagged at risk,All products,... + team CNN photos,4908,0.7886,0.0697,47.9507
+Customers the churn model flagged at risk,All products,... + ResNet-50 photos,4908,0.7896,0.0699,48.091
+Customers the churn model flagged at risk,Brand-new products,Random picks,1658,0.5,0.0054,1.0
+Customers the churn model flagged at risk,Brand-new products,Catalog labels only,1658,0.6494,0.0416,7.6425
+Customers the churn model flagged at risk,Brand-new products,Team CNN photos only,1658,0.5515,0.0115,2.1045
+Customers the churn model flagged at risk,Brand-new products,ResNet-50 photos only,1658,0.5561,0.0175,3.2121
+Customers the churn model flagged at risk,Brand-new products,Best-sellers + history + labels,1658,0.6499,0.0495,9.0824
+Customers the churn model flagged at risk,Brand-new products,... + team CNN photos,1658,0.6486,0.0476,8.7501
+Customers the churn model flagged at risk,Brand-new products,... + ResNet-50 photos,1658,0.6474,0.0458,8.4178

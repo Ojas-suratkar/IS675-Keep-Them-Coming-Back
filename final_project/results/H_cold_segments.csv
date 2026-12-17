@@ -1,0 +1,5 @@
+Segmentation,Val MAP@12,Test MAP@12
+one list for everyone,0.00717,0.00773
+age band,0.0084,0.00875
+age band x fashion-news flag,0.00841,0.00891
+age band x club status,0.0083,0.00858

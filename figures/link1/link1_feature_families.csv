@@ -1,0 +1,9 @@
+Photo model,Feature family,AUC gain,AUC gain 95% CI low,AUC gain 95% CI high
+Team CNN,Taste profile (16),0.000278,-1.8e-05,0.000579
+Team CNN,Style spread,-2.2e-05,-0.000185,0.000152
+Team CNN,Taste drift,-0.000103,-0.00026,8e-05
+Team CNN,All three,0.000166,-0.000151,0.000486
+ResNet-50,Taste profile (16),0.000367,6.5e-05,0.000672
+ResNet-50,Style spread,-0.000112,-0.000242,9e-06
+ResNet-50,Taste drift,-0.0001,-0.000248,6.3e-05
+ResNet-50,All three,0.00031,6e-06,0.000647

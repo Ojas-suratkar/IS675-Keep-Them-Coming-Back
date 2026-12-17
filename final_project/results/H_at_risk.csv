@@ -1,0 +1,5 @@
+Churn-risk quartile,Customers,Last week's best-sellers,Part B recommender,Full system,Full vs Part B (%)
+Q1 lowest risk,12305,0.0109,0.04172,0.04259,2.06889
+Q2,12305,0.00876,0.03456,0.03428,-0.81564
+Q3,12304,0.00839,0.03556,0.03559,0.07976
+Q4 highest risk,12305,0.00858,0.03374,0.03432,1.70791

@@ -1,0 +1,5 @@
+Week,Returning customers,New or lapsed buyers,New launches (with photo),Candidates per customer,Purchases found among candidates,Share of purchases that are launches,Launch purchases found among candidates
+train1,50000,21736,794,54.4934,0.0679,0.026,0.069
+train2,50000,20679,1020,54.7308,0.0731,0.057,0.0425
+val,20000,19447,913,55.521,0.0708,0.0524,0.0437
+test,49219,19765,667,54.7457,0.0807,0.0407,0.058
